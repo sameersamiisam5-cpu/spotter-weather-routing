@@ -10,7 +10,7 @@ DEBUG = os.getenv("DJANGO_DEBUG", "True").lower() in ("1", "true", "yes")
 
 ALLOWED_HOSTS = [
     h.strip()
-    for h in os.getenv("ALLOWED_HOSTS", "localhost,127.0.0.1,.onrender.com").split(",")
+    for h in os.getenv("ALLOWED_HOSTS", "localhost,127.0.0.1,.onrender.com,.up.railway.app").split(",")
     if h.strip()
 ]
 
